@@ -1,0 +1,14 @@
+C:\PythonProjects\PythonProject4\.idea\inspectionProfiles\bin\Debug\net10.0\inspectionProfiles.exe
+C:\PythonProjects\PythonProject4\.idea\inspectionProfiles\bin\Debug\net10.0\inspectionProfiles.deps.json
+C:\PythonProjects\PythonProject4\.idea\inspectionProfiles\bin\Debug\net10.0\inspectionProfiles.runtimeconfig.json
+C:\PythonProjects\PythonProject4\.idea\inspectionProfiles\bin\Debug\net10.0\inspectionProfiles.dll
+C:\PythonProjects\PythonProject4\.idea\inspectionProfiles\bin\Debug\net10.0\inspectionProfiles.pdb
+C:\PythonProjects\PythonProject4\.idea\inspectionProfiles\obj\Debug\net10.0\inspectionProfiles.GeneratedMSBuildEditorConfig.editorconfig
+C:\PythonProjects\PythonProject4\.idea\inspectionProfiles\obj\Debug\net10.0\inspectionProfiles.AssemblyInfoInputs.cache
+C:\PythonProjects\PythonProject4\.idea\inspectionProfiles\obj\Debug\net10.0\inspectionProfiles.AssemblyInfo.cs
+C:\PythonProjects\PythonProject4\.idea\inspectionProfiles\obj\Debug\net10.0\inspectionProfiles.csproj.CoreCompileInputs.cache
+C:\PythonProjects\PythonProject4\.idea\inspectionProfiles\obj\Debug\net10.0\inspectionProfiles.dll
+C:\PythonProjects\PythonProject4\.idea\inspectionProfiles\obj\Debug\net10.0\refint\inspectionProfiles.dll
+C:\PythonProjects\PythonProject4\.idea\inspectionProfiles\obj\Debug\net10.0\inspectionProfiles.pdb
+C:\PythonProjects\PythonProject4\.idea\inspectionProfiles\obj\Debug\net10.0\inspectionProfiles.genruntimeconfig.cache
+C:\PythonProjects\PythonProject4\.idea\inspectionProfiles\obj\Debug\net10.0\ref\inspectionProfiles.dll
