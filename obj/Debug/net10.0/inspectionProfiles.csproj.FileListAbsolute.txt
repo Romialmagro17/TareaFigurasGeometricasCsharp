@@ -12,3 +12,4 @@ C:\PythonProjects\PythonProject4\.idea\inspectionProfiles\obj\Debug\net10.0\refi
 C:\PythonProjects\PythonProject4\.idea\inspectionProfiles\obj\Debug\net10.0\inspectionProfiles.pdb
 C:\PythonProjects\PythonProject4\.idea\inspectionProfiles\obj\Debug\net10.0\inspectionProfiles.genruntimeconfig.cache
 C:\PythonProjects\PythonProject4\.idea\inspectionProfiles\obj\Debug\net10.0\ref\inspectionProfiles.dll
+C:\PythonProjects\PythonProject4\.idea\inspectionProfiles\obj\Debug\net10.0\inspectionProfiles.sourcelink.json

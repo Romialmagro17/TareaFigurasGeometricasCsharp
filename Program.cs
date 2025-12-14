@@ -1,126 +1,72 @@
 ﻿using System;
 
-// Definición de la clase para la figura geométrica Círculo
-public class Circulo
+// Definición de la Clase Estudiante
+public class Estudiante
 {
-    // Encapsulación del dato primitivo para el radio
-    // El tipo 'double' se usa para manejar valores decimales para el radio.
-    private double _radio;
+    // Atributos o Campos de la Clase
+    public int ID { get; set; }
+    public string Nombres { get; set; }
+    public string Apellidos { get; set; }
+    public string Direccion { get; set; }
 
-    // Constructor de la clase Círculo
-    // Inicializa el objeto Circulo con un radio dado.
-    public Circulo(double radio)
+    // El requisito clave: Un array para almacenar los 3 números de teléfono
+    public string[] NumerosTelefono { get; set; }
+
+    // Constructor de la clase
+    public Estudiante(int id, string nombres, string apellidos, string direccion)
     {
-        _radio = radio;
+        this.ID = id;
+        this.Nombres = nombres;
+        this.Apellidos = apellidos;
+        this.Direccion = direccion;
+        // Inicializamos el array de 3 elementos
+        this.NumerosTelefono = new string[3]; 
     }
 
-    // Propiedad (Getter) para acceder al radio.
-    // Permite leer el valor del radio desde fuera de la clase.
-    public double Radio
+    // Método para mostrar la información completa del estudiante
+    public void MostrarInformacion()
     {
-        get { return _radio; }
-    }
-
-    // CalcularArea es una función que devuelve un valor double.
-    // Se utiliza para calcular el área de un círculo.
-    // Fórmula: Área = $\pi * radio^2$
-    public double CalcularArea()
-    {
-        // Math.PI es una constante de la clase Math que representa el valor de $\pi$.
-        return Math.PI * _radio * _radio;
-    }
-
-    // CalcularPerimetro es una función que devuelve un valor double.
-    // Se utiliza para calcular el perímetro (circunferencia) de un círculo.
-    // Fórmula: Perímetro = $2 * \pi * radio$
-    public double CalcularPerimetro()
-    {
-        return 2 * Math.PI * _radio;
+        Console.WriteLine("\n=======================================");
+        Console.WriteLine("        REGISTRO DE ESTUDIANTE         ");
+        Console.WriteLine("=======================================");
+        Console.WriteLine($"ID: {ID}");
+        Console.WriteLine($"Nombres: {Nombres}");
+        Console.WriteLine($"Apellidos: {Apellidos}");
+        Console.WriteLine($"Dirección: {Direccion}");
+        
+        // Iteramos sobre el array para mostrar cada número de teléfono
+        Console.WriteLine("\n--- Números de Teléfono (Array) ---");
+        for (int i = 0; i < NumerosTelefono.Length; i++)
+        {
+            Console.WriteLine($"  Teléfono {i + 1}: {NumerosTelefono[i]}");
+        }
+        Console.WriteLine("-----------------------------------");
     }
 }
 
-// Definición de la clase para la figura geométrica Rectángulo
-public class Rectangulo
-{
-    // Encapsulación de los datos primitivos para la base y la altura
-    // El tipo 'double' se usa para manejar valores decimales para las dimensiones.
-    private double _base;
-    private double _altura;
-
-    // Constructor de la clase Rectangulo
-    // Inicializa el objeto Rectangulo con una base y una altura dadas.
-    public Rectangulo(double baseRectangulo, double alturaRectangulo)
-    {
-        _base = baseRectangulo;
-        _altura = alturaRectangulo;
-    }
-
-    // Propiedad (Getter) para acceder a la base.
-    public double Base
-    {
-        get { return _base; }
-    }
-
-    // Propiedad (Getter) para acceder a la altura.
-    public double Altura
-    {
-        get { return _altura; }
-    }
-
-    // CalcularArea es una función que devuelve un valor double.
-    // Se utiliza para calcular el área de un rectángulo.
-    // Fórmula: Área = base * altura
-    public double CalcularArea()
-    {
-        return _base * _altura;
-    }
-
-    // CalcularPerimetro es una función que devuelve un valor double.
-    // Se utiliza para calcular el perímetro de un rectángulo.
-    // Fórmula: Perímetro = $2 * (base + altura)$
-    public double CalcularPerimetro()
-    {
-        return 2 * (_base + _altura);
-    }
-}
-
-// Clase principal para la ejecución del programa
+// 2. Programa Principal (Clase Program)
 public class Program
 {
-    // Método principal donde comienza la ejecución del programa
     public static void Main(string[] args)
     {
-        Console.WriteLine("--- Cálculo de Círculo ---");
-        
-        // Crear una instancia de Circulo con radio 5.0
-        Circulo miCirculo = new Circulo(5.0);
-        
-        // Mostrar el radio del círculo
-        Console.WriteLine($"Radio del Círculo: {miCirculo.Radio}");
-        
-        // Calcular e imprimir el área del círculo
-        double areaCirculo = miCirculo.CalcularArea();
-        Console.WriteLine($"Área del Círculo: {areaCirculo:F2}"); // :F2 para mostrar solo dos decimales
-        
-        // Calcular e imprimir el perímetro del círculo
-        double perimetroCirculo = miCirculo.CalcularPerimetro();
-        Console.WriteLine($"Perímetro del Círculo: {perimetroCirculo:F2}");
-        
-        Console.WriteLine("\n--- Cálculo de Rectángulo ---");
-        
-        // Crear una instancia de Rectangulo con base 10.0 y altura 4.5
-        Rectangulo miRectangulo = new Rectangulo(10.0, 4.5);
-        
-        // Mostrar la base y la altura del rectángulo
-        Console.WriteLine($"Base del Rectángulo: {miRectangulo.Base}");
-        Console.WriteLine($"Altura del Rectángulo: {miRectangulo.Altura}");
-        
-        // Calcular e imprimir el área del rectángulo
-        double areaRectangulo = miRectangulo.CalcularArea();
-        Console.WriteLine($"Área del Rectángulo: {areaRectangulo:F2}");
-        
-        // Calcular e imprimir el perímetro del rectángulo
-        double perimetroRectangulo = miRectangulo.CalcularPerimetro();
-        Console.WriteLine($"Perímetro del Rectangulo: {perimetroRectangulo:F2}");
+        Console.WriteLine("INICIO DEL PROGRAMA DE GESTIÓN DE REGISTROS");
+
+        // Creación de un objeto de la Clase Estudiante
+        Estudiante estudianteNuevo = new Estudiante(
+            id: 2024001, 
+            nombres: "María Fernanda", 
+            apellidos: "Gómez Salas", 
+            direccion: "Av. Los Sauces N34, Guayaquil"
+        );
+
+        // Asignación de los 3 números de teléfono al Array
+        estudianteNuevo.NumerosTelefono[0] = "098-765-4321"; // Índice 0
+        estudianteNuevo.NumerosTelefono[1] = "04-234-5678";  // Índice 1
+        estudianteNuevo.NumerosTelefono[2] = "099-111-2222"; // Índice 2 (el tercer número)
+
+        // Llamada al método para visualizar el registro
+        estudianteNuevo.MostrarInformacion();
+
+        Console.WriteLine("\nFIN DEL PROGRAMA. Datos procesados correctamente.");
     }
 }
