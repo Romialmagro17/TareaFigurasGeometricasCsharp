@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("inspectionProfiles")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e32494ca2a53add3e27ef0cb52de98e4b38996e2")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+98ed5a14fb3495df5cd050d5f883b1ea5b58928c")]
 [assembly: System.Reflection.AssemblyProductAttribute("inspectionProfiles")]
 [assembly: System.Reflection.AssemblyTitleAttribute("inspectionProfiles")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
